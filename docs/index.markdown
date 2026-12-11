@@ -37,6 +37,16 @@ title: "GG Seminar 2026"
 
 ## Next: 2026-12-11
 
+## 2026-12-18
+- T. Takahashi
+    - [arXiv:2611.13170](https://arxiv.org/abs/2611.13170)  
+Charlie Sharpe, Thomas F. M. Spieksma, Yonadav Barry Ginat, Ricarda S. Beckmann, Alexander Heger, Bence Kocsis  
+_Depletion of Dark Matter Spikes by Massive Black Hole Mergers_
+- K. Kubota
+    - [arXiv:2611.31381](https://arxiv.org/abs/2611.31381)  
+Lucía Vélez-Tartajo, Vitor Cardoso, Jaime Redondo-Yuste  
+_How to Play a Black Hole: Understanding Quasinormal Mode Excitation_
+
 ## 2026-11-20
 -  T. S. Yamamoto
     - [arXiv:2510.02433](https://arxiv.org/abs/2510.02433)  
