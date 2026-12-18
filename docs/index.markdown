@@ -36,6 +36,14 @@ title: "GG Seminar 2026"
  - Logs [2025](https://htmlpreview.github.io/?https://github.com/keiichirokubota/ggseminar/blob/main/logs/GG2025.html) [2024](https://htmlpreview.github.io/?https://github.com/keiichirokubota/ggseminar/blob/main/logs/GG2024.html) [2023](https://htmlpreview.github.io/?https://github.com/keiichirokubota/ggseminar/blob/main/logs/GG2023.html) [2022](https://htmlpreview.github.io/?https://github.com/keiichirokubota/ggseminar/blob/main/logs/GG2022.html) [2021](https://htmlpreview.github.io/?https://github.com/keiichirokubota/ggseminar/blob/main/logs/GG2021.html) [2020](https://htmlpreview.github.io/?https://github.com/keiichirokubota/ggseminar/blob/main/logs/GG2020.html) [2019](https://htmlpreview.github.io/?https://github.com/keiichirokubota/ggseminar/blob/main/logs/GG2019.html)  [2018](https://htmlpreview.github.io/?https://github.com/keiichirokubota/ggseminar/blob/main/logs/GG2018.html) [2017](https://htmlpreview.github.io/?https://github.com/keiichirokubota/ggseminar/blob/main/logs/GG2017.html)
 
 ## Next: 2026-12-11
+- K. Kubota
+    - [arXiv:2611.05472](https://arxiv.org/abs/2611.05472)  
+Adrien Kuntz  
+_The Start Time of Ringdown_
+- N. Uchikata
+    - [arXiv:2612.23563](https://arxiv.org/abs/2612.23563)  
+ The LIGO Scientific Collaboration,  the Virgo Collaboration,  the KAGRA Collaboration, additional authors  
+_GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run_
 
 ## 2026-12-18
 - T. Takahashi
